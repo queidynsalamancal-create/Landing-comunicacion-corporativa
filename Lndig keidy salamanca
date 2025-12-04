@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Comunicación Corporativa & Marketing Digital · Agencia Personal</title>
+  <meta name="description" content="Servicios de comunicación corporativa y marketing digital para marcas globales — gestión de contenido, campañas digitales y relaciones con medios.">
+  <style>
+    :root{
+      --bg: #0b0b0b;
+      --panel: #0f0f10;
+      --ink: #f6f5f3;
+      --muted: #bdb5b9;
+      --accent-gold: #d4af37;
+      --accent-pink: #f6cfe1;
+      --glass: rgba(255,255,255,0.04);
+      --border: rgba(255,255,255,0.06);
+      --radius: 14px;
+      --maxw: 1100px;
+      --shadow: 0 8px 30px rgba(2,2,2,0.6);
+      --ease: cubic-bezier(.2,.9,.3,1);
+      font-family: Inter, ui-sans-serif, system-ui;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: var(--bg);
+      color:var(--ink);
+      line-height:1.45;
+      padding-bottom:60px;
+    }
+    .container{max-width:var(--maxw);margin:0 auto;padding:28px;}
+
+    header{
+      position:sticky;top:0;z-index:60;
+      backdrop-filter: blur(6px);
+      background:rgba(11,11,11,0.7);
+      border-bottom:1px solid var(--border);
+    }
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;}
+    .brand{display:flex;align-items:center;gap:12px;padding:12px 0;}
+    .logo{
+      width:46px;height:46px;border-radius:10px;
+      background:linear-gradient(135deg,var(--accent-gold),var(--accent-pink));
+      display:flex;align-items:center;justify-content:center;font-weight:700;color:#0b0b0b;
+      box-shadow: var(--shadow);
+      font-size:18px;
+    }
+    nav{display:flex;gap:14px;}
+    nav a{color:var(--muted);text-decoration:none;font-size:14px;padding:8px 10px;border-radius:10px;}
+    nav a:hover{color:var(--ink);background:var(--glass);}
+
+    .cta-primary{
+      background: linear-gradient(90deg,var(--accent-gold), #f0d48a);
+      color:#0b0b0b;padding:10px 16px;border-radius:12px;
+      font-weight:600;text-decoration:none;
+    }
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:42px 0;}
+    .hero-badge{
+      display:inline-block;background:linear-gradient(90deg,var(--accent-pink), rgba(246,207,225,0.12));
+      padding:6px 10px;border-radius:999px;font-size:13px;margin-bottom:12px;border:1px solid rgba(255,255,255,0.04);
+    }
+    .card{background:rgba(255,255,255,0.03);border-radius:var(--radius);padding:18px;border:1px solid var(--border);}
+
+    /* Services */
+    #servicios{padding:36px 0}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+    .service-card{padding:18px;border-radius:14px;background:rgba(255,255,255,0.02);border:1px solid var(--border)}
+
+    /* Methodology */
+    #metodologia{padding:36px 0}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .step{background:var(--panel);padding:16px;border-radius:12px;border:1px solid var(--border);text-align:center}
+    .step .num{
+      width:44px;height:44px;border-radius:10px;
+      background:linear-gradient(90deg,var(--accent-pink),var(--accent-gold));
+      display:inline-grid;place-items:center;
+      font-weight:700;color:#0b0b0b;margin-bottom:10px;
+    }
+
+    /* Clients */
+    #clientes{padding:36px 0}
+    .clients-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    .logo-placeholder{
+      width:140px;height:48px;border-radius:8px;background:rgba(255,255,255,0.02);
+      display:flex;align-items:center;justify-content:center;color:var(--muted);border:1px dashed rgba(255,255,255,0.05)
+    }
+
+    /* FAQ */
+    #faq{padding:36px 0}
+    details{background:var(--panel);padding:14px;border-radius:10px;border:1px solid var(--border);margin-bottom:10px}
+    summary{cursor:pointer;font-weight:600}
+
+    /* Contact (updated) */
+    #contacto{padding:36px 0}
+
+    footer{margin-top:36px;padding:28px 0;color:var(--muted);text-align:center;font-size:14px;border-top:1px solid var(--border)}
+
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .services-grid{grid-template-columns:repeat(2,1fr)}
+      .steps{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:600px){
+      .services-grid{grid-template-columns:1fr}
+      .steps{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav-inner">
+    <div class="brand">
+      <div class="logo">LP</div>
+      <div>
+        <h1 style="margin:0;font-size:16px">Landing Pro · Comunicación & Marketing</h1>
+        <p style="margin:0;font-size:12px;color:var(--muted)">Canadá • Arabia Saudita (referencia)</p>
+      </div>
+    </div>
+
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#metodologia">Metodología</a>
+      <a href="#clientes">Clientes</a>
+      <a href="#faq">FAQ</a>
+      <a class="cta-primary" href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <span class="hero-badge">Comunicación · Global / Online</span>
+      <h2 style="margin:0;font-size:34px">Comunicación corporativa y marketing digital para marcas ambiciosas</h2>
+      <p style="color:var(--muted);margin-top:12px">Gestiono contenido, diseño campañas digitales y trabajo relaciones con medios para marcas globales. Creatividad estratégica + ejecución precisa.</p>
+
+      <div style="margin-top:18px;display:flex;gap:12px;">
+        <a class="cta-primary" href="#contacto">Enviar mensaje</a>
+        <a href="#servicios" style="color:var(--muted);text-decoration:none;border:1px solid var(--border);padding:8px 12px;border-radius:10px;">Ver servicios</a>
+      </div>
+    </div>
+
+    <aside class="card">
+      <p style="margin:0 0 6px 0;font-size:13px;color:var(--muted)">Referencias geográficas</p>
+      <h3 style="margin:6px 0 12px 0;font-size:20px">Canadá · Arabia Saudita</h3>
+      <p style="color:var(--muted);font-size:13px">Gestión remota y adaptación cultural para audiencias internacionales.</p>
+    </aside>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios">
+    <h3 style="margin:0;font-size:22px">Servicios</h3>
+    <p style="color:var(--muted);margin-top:8px;max-width:760px">Servicios para empresas y público general que buscan comunicación elegante y estratégica.</p>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <h4>Gestión de redes sociales</h4>
+        <p style="color:var(--muted)">Estrategia, contenidos y calendarización.</p>
+      </div>
+
+      <div class="service-card">
+        <h4>Crecimiento de comunidad</h4>
+        <p style="color:var(--muted)">Engagement y tácticas orgánicas sostenibles.</p>
+      </div>
+
+      <div class="service-card">
+        <h4>Campañas digitales</h4>
+        <p style="color:var(--muted)">Creatividades, segmentación y análisis de KPI.</p>
+      </div>
+
+      <div class="service-card">
+        <h4>Relaciones con medios</h4>
+        <p style="color:var(--muted)">PR, press kits y contactos estratégicos.</p>
+      </div>
+
+      <div class="service-card">
+        <h4>Contenido multilingüe</h4>
+        <p style="color:var(--muted)">Redacción adaptada y sensibilidad cultural.</p>
+      </div>
+
+      <div class="service-card">
+        <h4>Consultoría estratégica</h4>
+        <p style="color:var(--muted)">Auditorías y roadmaps de comunicación.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Metodología -->
+  <section id="metodologia">
+    <h3 style="margin:0;font-size:22px">Cómo trabajo · Metodología</h3>
+    <p style="color:var(--muted);margin-top:8px">Proceso claro orientado a resultados.</p>
+
+    <div class="steps" style="margin-top:16px">
+      <div class="step">
+        <div class="num">1</div>
+        Diagnóstico
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        Estrategia
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        Implementación
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        Análisis & Escala
+      </div>
+    </div>
+  </section>
+
+  <!-- Clientes -->
+  <section id="clientes">
+    <h3 style="margin:0;font-size:22px">Clientes & Experiencia</h3>
+    <p style="color:var(--muted);margin-top:8px">Trabajo con marcas globales y proyectos remotos.</p>
+
+    <div class="clients-row" style="margin-top:16px">
+      <div class="logo-placeholder">Canadá (placeholder)</div>
+      <div class="logo-placeholder">Arabia Saudita (placeholder)</div>
+      <div class="logo-placeholder">Editorial (placeholder)</div>
+      <div class="logo-placeholder">Startup (placeholder)</div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <h3 style="margin:0;font-size:22px">Preguntas frecuentes</h3>
+
+    <div style="margin-top:12px">
+      <details>
+        <summary>¿Trabajas con clientes internacionales?</summary>
+        <p style="color:var(--muted)">Sí, adapto horarios y entregas según la zona.</p>
+      </details>
+
+      <details>
+        <summary>¿Ofreces paquetes mensuales?</summary>
+        <p style="color:var(--muted)">Sí, tanto retainer mensual como proyectos puntuales.</p>
+      </details>
+
+      <details>
+        <summary>¿Cuándo se ven resultados?</summary>
+        <p style="color:var(--muted)">Depende del objetivo: campañas pueden mostrar resultados en días; crecimiento orgánico en semanas.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CONTACTO (ACTUALIZADO CON TU GOOGLE FORM) -->
+  <section id="contacto">
+    <h3 style="margin:0;font-size:22px">Contacto</h3>
+    <p style="color:var(--muted);margin-top:8px">Completa el siguiente formulario y responderé a la brevedad.</p>
+
+    <div style="margin-top:16px;overflow:hidden;border-radius:14px;border:1px solid var(--border);background:var(--panel);padding:0;">
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSe9QfMmf51P6tmKn6XLZIS7htiSRxysfF0n5xHtiUvCxf-Q2g/viewform?embedded=true"
+      width="100%" height="900" frameborder="0" marginheight="0" marginwidth="0">Cargando…</iframe>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Comunicación corporativa & Marketing Digital · Marca personal
+  </footer>
+
+</main>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
